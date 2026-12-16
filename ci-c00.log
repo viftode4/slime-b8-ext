@@ -1,0 +1,9 @@
+run 49707175846 https://github.com/viftode4/slime-b8-ext/actions/runs/49707175846
+t	run	﻿2026-12-16T03:06:37.1348295Z ##[group]Run echo "$CMD" | base64 -d | bash -e
+[36;1mecho "$CMD" | base64 -d | bash -e[0m
+shell: /usr/bin/bash -e {0}
+env:
+  CMD: ZysrIC1PMiAtbyBiOCBiOC5jcHAgJiYgcHl0aG9uMyBydW44LnB5IGNodW5rcy9jMDAgcmVzX2MwMC50eHQ7IGVjaG8gTElORVM7IHdjIC1sIDwgcmVzX2MwMC50eHQ7IGVjaG8gTk9fSElUOyBncmVwIC1jICdoaXRzIDAnIHJlc19jMDAudHh0OyBlY2hvIE5PTl9aRVJPOyBncmVwIC12ICdoaXRzIDAnIHJlc19jMDAudHh0IHwgaGVhZCAtMjA=
+##[endgroup]
+HIT 14 5,10,12,14,15,35 
+##[error]Process completed with exit code 143.
